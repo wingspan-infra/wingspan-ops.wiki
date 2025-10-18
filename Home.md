@@ -1,8 +1,9 @@
-# 🛰️ Wingspan Data Hub
+# 🛰️ Wingspan Data Site
 
-> _“If it’s not broken, it’s probably still in Jita.”_
+> _“If it’s not broken, ask the IT director.”_
 
-Welcome to the **Wingspan Data Hub** — a modern reimagining of the classic Short Circuit tool, lovingly rebuilt to survive the wilds of wormhole space and the developer’s caffeine intake.  
+Welcome to the **Wingspan Data Hub** — a modern reimagining of the classic Short Circuit tool.
+
 You can visit the live version here:  
 👉 **[ops.deliverynetwork.space](https://ops.deliverynetwork.space/)**
 
@@ -10,7 +11,7 @@ You can visit the live version here:
 
 ## 🚀 What Is This?
 
-The Data Hub is a central web tool designed to support Wingspan and friends in navigating, tracking, and occasionally flexing about their wormhole escapades.  
+The whole site was cobbled together because I never login anymore and I got annoyed by ghosting techs, so i thought I would join in. 
 Originally built as a replacement for an aging tool, this shiny new version is faster, cleaner, and slightly less likely to catch fire.
 
 It’s powered by:
@@ -18,7 +19,7 @@ It’s powered by:
 - EVE Online SSO for authentication
 - Hourly-updated system kill data
 - Static stargate maps for routing
-- Enough logging to make a CCP dev blush
+- Enough logging to make a CCP dev wake up.
 
 ---
 
@@ -26,13 +27,13 @@ It’s powered by:
 
 ### 🕳️ Live Wormhole Connections
 Stop manually scanning that C2 — you can now view **real-time connections** pulled from EVE-Scout’s public API.  
-See what’s open, what’s closing, and where your next terrible idea might lead.
+See what’s open, what’s closing, and where your next empty wormhole is going to be.
 
 ---
 
 ### 🧭 Route Planner (“Short Circuit”)
-Plot a route through wormhole space faster than you can say “mass critical”.  
-Whether you’re escaping a hunter or planning an op, the Short Circuit map helps you find the shortest, safest, or most chaotic path between systems.
+Plot a route through wormhole space faster than you can say “fine delph”.  
+Whether you’re escaping a hunter or planning an op, the Short Circuit map helps you find the shortest route.
 
 ---
 
@@ -45,7 +46,7 @@ Misspell it, and you’ll be politely mocked by the lookup tool.
 
 ### 📈 Agent Leaderboard
 Finally, **a leaderboard for people who stare at probe scanners all day**.  
-Tracks agent scan counts so you can brag (or quietly sob) about your productivity.
+Tracks agent scan counts so you can resent your corp mates
 
 ---
 
@@ -70,22 +71,18 @@ Powered by EVE’s ESI API, the Data Hub automatically fetches **system kill dat
 
 ## 🪙 Support the Hub
 
-Running servers costs ISK — or at least real-world equivalents.  
-If you find this tool useful (or mildly entertaining), consider fueling the dev’s caffeine reserves:
-
-☕ **Buy the dev a coffee**  
 🪙 **Send some PLEX**  
-❤️ **Or just leave nice feedback in the form!**
+❤️ **Or just leave nice feedback in the form!** 
+[Feeback](https://docs.google.com/forms/d/e/1FAIpQLScqckET-TchCiLYNrs7Ln0VqtqwEI7buZpUEnwUVHCqgcoX7g/viewform)
 
 ---
 
-## 🛠️ Future Plans
+## 🛠️ Future Plans?
 
 - Enhanced wormhole chain visualization  
-- System intel overlays  
-- Expanded leaderboards  
-- API endpoints for integration with other tools  
-- Maybe… dark mode? (If we remember.)
+- Expanded leaderboards (turnur connections) 
+- Additional end points  
+- Maybe… dark mode if I can face CSS management
 
 ---
 
