@@ -90,14 +90,8 @@ Powered by EVE’s ESI API, the Data Hub automatically fetches **system kill dat
 
 Huge thanks to:
 - **EVE-Scout** for their Thera connections API  
-- **CCP Games** for ESI and the occasional existential dread  
-- **Wingspan Agents** who test this by immediately breaking it  
-- Everyone who still believes in spreadsheets in space
+- **CCP Games** for ESI (when it works)
+- **Wingspan Agents** who say thank you and dont login.
+- Everyone who still believes people live in wormholes.
 
----
 
-### 🧾 TL;DR
-**ops.deliverynetwork.space** = Wormholes, routes, kills, and chaos — all in one place.  
-Fast. Functional. Frequently refactored.
-
----
