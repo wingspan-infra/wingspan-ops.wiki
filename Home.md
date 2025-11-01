@@ -38,7 +38,7 @@ Whether you’re escaping a hunter or planning an op, the Short Circuit map help
 ---
 
 ### 🧑‍🚀 Character Lookup
-Need to know if that random pilot in local is trouble?  
+Need to know everything about someone in local?  
 Type their name and get instant info.  
 Misspell it, and you’ll be politely mocked by the lookup tool.
 
@@ -73,7 +73,7 @@ Powered by EVE’s ESI API, the Data Hub automatically fetches **system kill dat
 
 🪙 **Send some PLEX**  
 ❤️ **Or just leave nice feedback in the form!** 
-[Feeback](https://docs.google.com/forms/d/e/1FAIpQLScqckET-TchCiLYNrs7Ln0VqtqwEI7buZpUEnwUVHCqgcoX7g/viewform)
+[Feedback](https://docs.google.com/forms/d/e/1FAIpQLScqckET-TchCiLYNrs7Ln0VqtqwEI7buZpUEnwUVHCqgcoX7g/viewform)
 
 ---
 
@@ -82,7 +82,8 @@ Powered by EVE’s ESI API, the Data Hub automatically fetches **system kill dat
 - Enhanced wormhole chain visualization  
 - Expanded leaderboards (turnur connections) 
 - Additional end points  
-- Maybe… dark mode if I can face CSS management
+- Set destination option
+- Additional options on short circuit
 
 ---
 
