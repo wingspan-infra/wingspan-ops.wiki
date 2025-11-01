@@ -55,6 +55,11 @@ Powered by EVE’s ESI API, the Data Hub automatically fetches **system kill dat
 
 ---
 
+### Grown up Notes
+If you have any occasions where the data is missing, hammer the refresh button and the data will appear. 
+
+---
+
 ## 🧠 How It Works (Under the Hood)
 
 | Component | Description |
